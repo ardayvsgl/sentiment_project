@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+# Word lock files
+~$*
+# LLM response cache
+*.cache.jsonl
+# AI assistant working notes
+CLAUDE.md
+PROMPT.md

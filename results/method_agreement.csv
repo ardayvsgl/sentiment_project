@@ -1,0 +1,3 @@
+lang,all_methods_wrong,bert_vs_llm_agreement,bert_vs_vader_agreement,llm_vs_vader_agreement
+en,161,0.772,0.591,0.556
+tr,152,0.739,0.303,0.426

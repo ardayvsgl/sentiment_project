@@ -1,0 +1,7 @@
+method,lang,pred_negative,pred_neutral,pred_positive,unparseable
+bert,en,537,537,426,0
+bert,tr,616,424,460,0
+llm,en,496,597,407,2
+llm,tr,456,612,432,2
+vader,en,419,437,644,0
+vader,tr,31,1416,53,0

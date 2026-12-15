@@ -1,0 +1,7 @@
+lang,label,n,mean_chars,median_words
+en,negative,500,102.2,18
+en,neutral,500,89.2,14
+en,positive,500,83.6,13
+tr,negative,500,287.0,22
+tr,neutral,500,57.9,8
+tr,positive,500,172.7,18
